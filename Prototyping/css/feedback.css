@@ -524,3 +524,17 @@ dialog {
 #launch[hidden] {
   display: none !important;
 }
+
+#launch.gift-launch {
+  background:#00929c;
+  color:#fff;
+  padding:12px 16px;
+  border-radius:8px 0 0 8px;
+  font:700 14px/20px Lato,Arial,sans-serif;
+  gap:5px;
+  width:auto;
+  white-space:nowrap;
+  box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+#launch.gift-launch span {display:inline}
+#launch.gift-launch:hover {background:#0f7b7b}
